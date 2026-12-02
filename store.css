@@ -74,3 +74,15 @@
 #colour-buttons .colour-swatch:hover{background:var(--ivory)}
 #colour-buttons .colour-swatch:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 @media(forced-colors:active){#colour-buttons .colour-swatch-fill{forced-color-adjust:none}#colour-buttons .colour-swatch[aria-pressed=true]{outline:2px solid Highlight}}
+
+
+.has-faheen .floating-whatsapp {
+  right: auto;
+  left: 24px;
+}
+
+@media (max-width: 700px) {
+  .has-faheen .floating-whatsapp {
+    left: 16px;
+  }
+}
