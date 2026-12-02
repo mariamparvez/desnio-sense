@@ -22,7 +22,7 @@ if (faheenPages.has(location.pathname.split('/').pop()) && !document.querySelect
     name: 'Faheen',
     business: 'Desnio Sense',
     color: '#27474e',
-    greeting: 'Hi, I’m Faheen. AI replies are currently unavailable. For help, use the Desnio Sense WhatsApp link.',
+    greeting: 'Hi, I’m Faheen. How can I help? You can also reach Desnio Sense through the WhatsApp link.',
     position: 'right',
     voice: false,
     actions: false,
