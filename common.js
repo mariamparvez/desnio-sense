@@ -23,6 +23,11 @@ if (faheenPages.has(location.pathname.split('/').pop()) && !document.querySelect
     business: 'Desnio Sense',
     color: '#27474e',
     greeting: 'Hi, I’m Faheen. How can I help? You can also reach Desnio Sense through the WhatsApp link.',
+    info: [
+      'Desnio Sense sells original streetwear, accessories, drinkware, and stationery. The shop includes T-shirts, hoodies, jerseys, caps, sweatshirts, phone cases, tote bags, bottles, coffee cups, plates, journals, notepads, and stickers.',
+      'Visitors can browse Shop all or use Customise to create a personalised product. The site also has a Corporate & Bulk Orders page.',
+      'The team can be reached at hello@desniosense.com, on WhatsApp at +91 88701 00469, or through the Help Centre. For order tracking, use Track orders on the storefront.',
+    ].join('\n'),
     position: 'right',
     voice: false,
     actions: false,
