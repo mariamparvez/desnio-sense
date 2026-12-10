@@ -29,7 +29,7 @@ if (faheenPages.has(location.pathname.split('/').pop()) && !document.querySelect
       'The team can be reached at hello@desniosense.com, on WhatsApp at +91 88701 00469, or through the Help Centre. For order tracking, use Track orders on the storefront.',
     ].join('\n'),
     position: 'right',
-    voice: false,
+    voice: true,
     actions: false,
   };
   const widget = document.createElement('script');
