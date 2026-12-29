@@ -16,7 +16,7 @@ const faheenPages = new Set([
   '', 'index.html', 'products.html', 'product.html', 'customise.html',
   'about.html', 'careers.html', 'corporate-orders.html', 'contact.html', 'faq.html', 'help.html',
 ]);
-const faheenUrl = 'https://mariamparvez.github.io/Faheen/widget.js';
+const faheenUrl = 'https://faheen.mariamparvez.in/widget.js';
 if (faheenPages.has(location.pathname.split('/').pop()) && !document.querySelector('script[data-desnio-faheen], [data-faheen]')) {
   const config = {
     name: 'Faheen',
